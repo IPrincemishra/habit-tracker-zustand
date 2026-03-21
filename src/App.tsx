@@ -1,12 +1,7 @@
 import { Box, Container, Typography } from "@mui/material";
-import useHabitStore from "./store/store";
-import AddHabitForm from "./components/addHabitForm";
+import AddHabitForm from "./components/AddHabitForm";
 
 function App() {
-  const store = useHabitStore();
-
-  console.log(store.habits);
-
   return (
     <Container>
       <Box>
