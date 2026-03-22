@@ -1,5 +1,6 @@
 import { Box, Container, Typography } from "@mui/material";
 import AddHabitForm from "./components/AddHabitForm";
+import HabitList from "./components/HabitList";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
         {/* Form */}
         <AddHabitForm />
         {/* list */}
+        <HabitList />
         {/* stack */}
       </Box>
     </Container>
